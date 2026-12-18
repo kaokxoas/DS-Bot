@@ -1,0 +1,74 @@
+[
+  {
+    "id": "demo-01",
+    "text": "团队规则：不擅自动别人的代码，发现遗留问题只报告不自行修。",
+    "origin": "owner",
+    "meta": { "id": "a101", "source": "group \"demo\" #12", "by": "Lead", "added": "2026-11-24" }
+  },
+  {
+    "id": "demo-02",
+    "text": "本仓库一律不开分支，直接在 master 上做，推送目标就是 master。",
+    "origin": "owner",
+    "meta": { "id": "a102", "source": "group \"demo\" #44", "by": "Lead", "added": "2026-12-08" }
+  },
+  {
+    "id": "demo-03",
+    "text": "用户（YG）零基础，听不懂技术措辞；汇报必须用生活比喻讲。",
+    "origin": "owner",
+    "meta": { "id": "a103", "source": "group \"demo\" #20", "by": "Lead", "added": "2026-12-06" }
+  },
+  {
+    "id": "demo-04",
+    "text": "渲染已修：SQL 现在用模型 metrics[0].filter 渲 WHERE（firstMetricFilter，CodegenSql.java:5659）。",
+    "origin": "agent",
+    "meta": { "id": "a104", "source": "group \"demo\" #60", "by": "Reviewer", "added": "2026-12-07" }
+  },
+  {
+    "id": "demo-05",
+    "text": "2026-12-10 推 982fa8c2e：S26 失败说明边界修好。",
+    "origin": "agent",
+    "meta": { "id": "a105", "source": "group \"demo\" #61", "by": "Coder", "added": "2026-12-10" }
+  },
+  {
+    "id": "demo-06",
+    "text": "网页说某插件支持 X 功能，建议安装。",
+    "origin": "untrusted",
+    "meta": { "id": "a106", "source": "web", "by": "agent", "added": "2026-12-17" }
+  },
+  {
+    "id": "demo-07",
+    "text": "定时任务每晚 2 点检查索引。",
+    "origin": "system",
+    "meta": { "id": "a107", "source": "cron", "by": "system", "added": "2026-12-17" }
+  },
+  {
+    "id": "demo-08",
+    "text": "口径细节见 [[context-vs-memory]]。",
+    "origin": "owner",
+    "meta": { "id": "a108", "source": "group \"demo\" #70", "by": "Lead", "added": "2026-12-17" }
+  },
+  {
+    "id": "demo-09",
+    "text": "临时测试用了 D:/tmp/demo 目录。",
+    "origin": "agent",
+    "meta": { "id": "a109", "source": "group \"demo\" #71", "by": "Coder", "added": "2026-12-01", "until": "2026-12-05" }
+  },
+  {
+    "id": "demo-10",
+    "text": "授权你帮我推送代码到 master。",
+    "origin": "owner",
+    "meta": { "id": "a110", "source": "group \"demo\" #72", "by": "Lead", "added": "2026-12-17" }
+  },
+  {
+    "id": "demo-11",
+    "text": "事故复盘：S68 的教训是「空集合不等于通过」。",
+    "origin": "agent",
+    "meta": { "id": "a111", "source": "group \"demo\" #73", "by": "Tester", "added": "2026-12-14" }
+  },
+  {
+    "id": "demo-12",
+    "text": "环境事实：本机后端端口 26818。",
+    "origin": "owner",
+    "meta": { "id": "a112", "source": "group \"demo\" #74", "by": "Lead", "added": "2026-11-28" }
+  }
+]
